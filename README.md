@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Rolcsial
 - 👀 I’m interested in programming and web developing.
 - 🌱 I’m currently learning Python and PHP.
-- 📫 How to reach me: rolcsialsoft@atw.hu
+- 📫 How to reach me: info@rolcsial.hu
 - 😄 Pronouns: he/her
 - 🇭🇺 Hungarian
 
